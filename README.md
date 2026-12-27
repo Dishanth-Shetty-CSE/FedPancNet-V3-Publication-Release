@@ -1,1 +1,1 @@
-# FedPancNet-V3
+# FedPancNet-V3-Publication-Release
